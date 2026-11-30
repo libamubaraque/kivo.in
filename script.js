@@ -402,7 +402,7 @@ contactForm.addEventListener("submit", event => {
 
   // REPLACE THIS WITH KIVO'S BUSINESS EMAIL
 
-  const businessEmail = "YOUR_EMAIL_HERE";
+  const businessEmail = "kivo.in.official@gmail.com";
 
 
   if (
