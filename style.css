@@ -1,15 +1,15 @@
 /* ==================================
-   KIVO - NAVY, BURGUNDY & OLIVE THEME
+   KIVO - BLACK & GREY THEME
 ================================== */
 
 :root {
-  --burgundy: #54152D;
-  --olive: #87905A;
-  --ivory: #14243B;
-  --wine: #0B1728;
-  --muted: #C0C8D1;
-  --white: #E8E8D9;
-  --border: #34445A;
+  --burgundy: #0B0B0B;
+  --olive: #929292;
+  --ivory: #191919;
+  --wine: #050505;
+  --muted: #B5B5B5;
+  --white: #E5E5E5;
+  --border: #383838;
 }
 
 /* Main backgrounds */
@@ -20,18 +20,42 @@ body,
 .faq,
 .modal-content,
 .service-card {
-  background: #14243B;
-  color: #E8E8D9;
+  background: #191919;
+  color: #E5E5E5;
 }
 
-/* Alternate section backgrounds */
+/* Alternate sections */
 
 .services,
 .process {
-  background: #1B2D46;
+  background: #242424;
 }
 
-/* Main headings */
+/* Navigation */
+
+.header {
+  background: #0B0B0B;
+  border-color: #383838;
+}
+
+.logo,
+.navigation a {
+  color: #E5E5E5;
+}
+
+.navigation a:hover {
+  color: #929292;
+}
+
+/* Hero */
+
+.hero,
+.why,
+.contact {
+  background: #0B0B0B;
+}
+
+/* Headings */
 
 .intro h2,
 .section-heading h2,
@@ -39,10 +63,19 @@ body,
 .faq h2,
 .modal-content h2,
 .modal-content h3 {
-  color: #E8E8D9;
+  color: #E5E5E5;
 }
 
-/* Paragraphs and descriptions */
+.intro h2 span,
+.section-heading h2 span,
+.why h2 span,
+.process h2 span,
+.faq h2 span,
+.contact h2 span {
+  color: #929292;
+}
+
+/* Text */
 
 .intro-text p,
 .section-heading > p,
@@ -51,99 +84,123 @@ body,
 .faq details p,
 .modal-content p,
 .modal-content li {
-  color: #C0C8D1;
+  color: #B5B5B5;
 }
 
 /* Service cards */
 
 .service-card {
-  border-color: #34445A;
+  background: #242424;
+  border-color: #383838;
 }
 
 .service-card:hover {
-  background: #54152D;
-  border-color: #87905A;
+  background: #383838;
+  border-color: #929292;
 }
 
 /* Portfolio */
 
 .portfolio {
-  background: #14243B;
+  background: #191919;
+}
+
+.work-dark {
+  background: #080808;
+  color: #E5E5E5;
+}
+
+.work-yellow {
+  background: #929292;
+  color: #080808;
 }
 
 .work-cream {
-  background: #263B53;
-  color: #E8E8D9;
+  background: #333333;
+  color: #E5E5E5;
 }
 
 /* Process */
 
 .process-list,
 .process-item {
-  border-color: #34445A;
+  border-color: #444444;
 }
 
 .process-item h3 {
-  color: #E8E8D9;
+  color: #E5E5E5;
 }
 
 /* FAQ */
 
 .faq details {
-  border-color: #34445A;
+  border-color: #383838;
 }
 
 .faq summary {
-  color: #E8E8D9;
-}
-
-/* Navigation */
-
-.header {
-  background: #14243B;
-  border-color: #34445A;
-}
-
-.navigation a {
-  color: #E8E8D9;
-}
-
-/* Modal */
-
-.modal-content {
-  background: #14243B;
-}
-
-.modal-close {
-  color: #87905A;
-}
-
-/* Forms */
-
-.contact-form input,
-.contact-form textarea,
-.contact-form select {
-  background: #14243B;
-  color: #E8E8D9;
-  border-color: #87905A;
+  color: #E5E5E5;
 }
 
 /* Buttons */
 
 .button-yellow {
-  background: #87905A;
-  color: #0B1728;
+  background: #929292;
+  color: #080808;
 }
 
 .button-yellow:hover {
-  background: #A0A875;
+  background: #C0C0C0;
 }
 
-/* Olive details */
+.button-outline {
+  border-color: #929292;
+  color: #E5E5E5;
+}
+
+/* Contact form */
+
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  background: #191919;
+  color: #E5E5E5;
+  border-color: #555555;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #929292;
+}
+
+/* Footer */
+
+.footer {
+  background: #050505;
+}
+
+.footer-logo,
+.footer-heading {
+  color: #929292 !important;
+}
+
+/* Details */
 
 .eyebrow,
 .service-index,
 .process-item > span,
+.text-link,
+.modal-close {
+  color: #929292;
+}
+
 .text-link {
-  color: #A0A875;
+  border-color: #929292;
+}
+
+.modal-content {
+  background: #191919;
+}
+
+.modal-close {
+  color: #E5E5E5;
 }
