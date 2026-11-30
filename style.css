@@ -1,176 +1,291 @@
 
-/* =================================
-   KIVO. — PURE BLACK THEME
-================================= */
+/* ==========================================
+   KIVO. — BLACK & GREY THEME
+   Premium • Minimal • Modern
+========================================== */
 
 :root {
-  --burgundy: #000000;
-  --olive: #999999;
-  --ivory: #080808;
-  --wine: #000000;
-  --muted: #AAAAAA;
-  --white: #FFFFFF;
-  --border: #262626;
+  --burgundy: #0B0B0B;
+  --olive: #929292;
+  --ivory: #191919;
+  --wine: #050505;
+  --muted: #B5B5B5;
+  --white: #E5E5E5;
+  --border: #383838;
 }
 
-/* Main background */
-body,
-.hero,
-.why,
-.contact,
-.footer {
-  background: #000000 !important;
-  color: #FFFFFF !important;
+/* GENERAL */
+
+body {
+  background: #0B0B0B;
+  color: #E5E5E5;
 }
 
-/* All section backgrounds */
-.intro,
-.portfolio,
-.faq,
-.modal-content {
-  background: #080808 !important;
-  color: #FFFFFF !important;
-}
+/* HEADER */
 
-.services,
-.process {
-  background: #0D0D0D !important;
-}
-
-/* Header */
 .header {
-  background: #000000 !important;
-  border-bottom: 1px solid #262626 !important;
+  background: #0B0B0B;
+  border-bottom: 1px solid #383838;
 }
 
-/* Cards */
+.logo,
+.navigation a {
+  color: #E5E5E5;
+}
+
+.navigation a:hover {
+  color: #929292;
+}
+
+/* HERO */
+
+.hero {
+  background: #0B0B0B;
+  color: #E5E5E5;
+}
+
+/* INTRODUCTION */
+
+.intro {
+  background: #191919;
+  color: #E5E5E5;
+}
+
+.intro h2,
+.section-heading h2 {
+  color: #E5E5E5;
+}
+
+.intro h2 span,
+.section-heading h2 span {
+  color: #929292;
+}
+
+.intro-text p,
+.section-heading > p {
+  color: #B5B5B5;
+}
+
+/* SERVICES */
+
+.services {
+  background: #242424;
+}
+
 .service-card {
-  background: #080808 !important;
-  color: #FFFFFF !important;
-  border: 1px solid #262626 !important;
+  background: #191919;
+  color: #E5E5E5;
+  border: 1px solid #383838;
+  transition: 0.3s ease;
 }
 
 .service-card:hover {
-  background: #111111 !important;
-  border-color: #777777 !important;
+  background: #303030;
+  border-color: #929292;
+  transform: translateY(-5px);
 }
 
-/* Headings */
-h1, h2, h3, h4,
-.logo,
-.navigation a,
-.faq summary {
-  color: #FFFFFF !important;
+.service-card h3 {
+  color: #E5E5E5;
 }
 
-/* Paragraphs */
-p,
-.intro-text,
-.service-card p,
-.process-item p,
-.faq details p,
-.modal-content p,
-.modal-content li {
-  color: #AAAAAA !important;
+.service-card p {
+  color: #B5B5B5;
 }
 
-/* Accent text */
-.intro h2 span,
-.section-heading h2 span,
-.why h2 span,
-.process h2 span,
-.faq h2 span,
-.contact h2 span,
-.eyebrow,
-.service-index {
-  color: #999999 !important;
+/* WHY KIVO */
+
+.why {
+  background: #0B0B0B;
+  color: #E5E5E5;
 }
 
-/* Portfolio */
+.why h2 span {
+  color: #929292;
+}
+
+/* PORTFOLIO */
+
+.portfolio {
+  background: #191919;
+  color: #E5E5E5;
+}
+
 .work-dark {
-  background: #000000 !important;
-  color: #FFFFFF !important;
+  background: #080808;
+  color: #E5E5E5;
 }
 
 .work-yellow {
-  background: #777777 !important;
-  color: #000000 !important;
+  background: #929292;
+  color: #080808;
 }
 
 .work-cream {
-  background: #111111 !important;
-  color: #FFFFFF !important;
+  background: #333333;
+  color: #E5E5E5;
 }
 
-/* Buttons */
-.button-yellow {
-  background: #FFFFFF !important;
-  color: #000000 !important;
-  border: 1px solid #FFFFFF !important;
+/* PROCESS */
+
+.process {
+  background: #242424;
+  color: #E5E5E5;
 }
 
-.button-yellow:hover {
-  background: #CCCCCC !important;
+.process-list,
+.process-item {
+  border-color: #444444;
 }
 
-.button-outline {
-  background: transparent !important;
-  color: #FFFFFF !important;
-  border: 1px solid #777777 !important;
+.process-item h3 {
+  color: #E5E5E5;
 }
 
-.button-outline:hover {
-  background: #FFFFFF !important;
-  color: #000000 !important;
+.process-item p {
+  color: #B5B5B5;
 }
 
-/* Form fields */
+/* FAQ */
+
+.faq {
+  background: #191919;
+  color: #E5E5E5;
+}
+
+.faq details {
+  border-bottom: 1px solid #383838;
+}
+
+.faq summary {
+  color: #E5E5E5;
+}
+
+.faq details p {
+  color: #B5B5B5;
+}
+
+/* CONTACT */
+
+.contact {
+  background: #0B0B0B;
+  color: #E5E5E5;
+}
+
+.contact h2 span {
+  color: #929292;
+}
+
 .contact-form input,
 .contact-form textarea,
 .contact-form select {
-  background: #080808 !important;
-  color: #FFFFFF !important;
-  border: 1px solid #333333 !important;
+  background: #191919;
+  color: #E5E5E5;
+  border: 1px solid #555555;
 }
 
 .contact-form input::placeholder,
 .contact-form textarea::placeholder {
-  color: #777777 !important;
+  color: #929292;
 }
 
-/* Borders */
-.process-list,
-.process-item,
-.faq details {
-  border-color: #292929 !important;
+/* BUTTONS */
+
+.button-yellow {
+  background: #929292;
+  color: #080808;
+  border: 1px solid #929292;
 }
 
-/* Footer */
+.button-yellow:hover {
+  background: #C5C5C5;
+}
+
+.button-outline {
+  background: transparent;
+  border: 1px solid #929292;
+  color: #E5E5E5;
+}
+
+.button-outline:hover {
+  background: #929292;
+  color: #080808;
+}
+
+/* TEXT DETAILS */
+
+.eyebrow,
+.service-index,
+.process-item > span,
+.text-link {
+  color: #929292;
+}
+
+.text-link {
+  border-color: #929292;
+}
+
+/* SERVICE POPUP */
+
+.modal-content {
+  background: #191919;
+  color: #E5E5E5;
+}
+
+.modal-content h2,
+.modal-content h3 {
+  color: #E5E5E5;
+}
+
+.modal-content p,
+.modal-content li {
+  color: #B5B5B5;
+}
+
+.modal-close {
+  color: #E5E5E5;
+}
+
+/* FOOTER */
+
 .footer {
-  background: #000000 !important;
-  border-top: 1px solid #222222 !important;
+  background: #050505;
+  color: #B5B5B5;
 }
 
 .footer-logo,
 .footer-heading {
-  color: #FFFFFF !important;
+  color: #929292 !important;
 }
 
-/* Popup */
-.modal-content {
-  background: #080808 !important;
-  color: #FFFFFF !important;
+/* LINKS */
+
+a {
+  transition: color 0.2s ease;
 }
 
-/* Scrollbar */
+/* SELECTION */
+
+::selection {
+  background: #929292;
+  color: #080808;
+}
+
+/* SCROLLBAR */
+
 ::-webkit-scrollbar {
-  width: 7px;
+  width: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #000000;
+  background: #0B0B0B;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #444444;
+  background: #454545;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #929292;
 }
