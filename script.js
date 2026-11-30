@@ -15,8 +15,9 @@ if (contactForm) {
     const formMessage = document.getElementById("formMessage");
 
     if (!name || !email || !service || !message) {
-      formMessage.textContent =
-        "Please complete all the required fields.";
+      if (formMessage) {
+        formMessage.textContent = "Please complete all the required fields.";
+      }
       return;
     }
 
@@ -38,10 +39,11 @@ if (contactForm) {
       "&su=" + encodeURIComponent(subject) +
       "&body=" + encodeURIComponent(body);
 
-    formMessage.textContent =
-      "Opening Gmail with your enquiry...";
+    if (formMessage) {
+      formMessage.textContent = "Opening Gmail with your enquiry...";
+    }
 
-window.location.href = gmailUrl;
+    window.location.href = gmailUrl;
   });
 }
 
