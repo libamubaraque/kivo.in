@@ -1,206 +1,176 @@
-/* ==================================
-   KIVO - BLACK & GREY THEME
-================================== */
+
+/* =================================
+   KIVO. — PURE BLACK THEME
+================================= */
 
 :root {
-  --burgundy: #0B0B0B;
-  --olive: #929292;
-  --ivory: #191919;
-  --wine: #050505;
-  --muted: #B5B5B5;
-  --white: #E5E5E5;
-  --border: #383838;
+  --burgundy: #000000;
+  --olive: #999999;
+  --ivory: #080808;
+  --wine: #000000;
+  --muted: #AAAAAA;
+  --white: #FFFFFF;
+  --border: #262626;
 }
 
-/* Main backgrounds */
-
+/* Main background */
 body,
+.hero,
+.why,
+.contact,
+.footer {
+  background: #000000 !important;
+  color: #FFFFFF !important;
+}
+
+/* All section backgrounds */
 .intro,
 .portfolio,
 .faq,
-.modal-content,
-.service-card {
-  background: #191919;
-  color: #E5E5E5;
+.modal-content {
+  background: #080808 !important;
+  color: #FFFFFF !important;
 }
-
-/* Alternate sections */
 
 .services,
 .process {
-  background: #242424;
+  background: #0D0D0D !important;
 }
 
-/* Navigation */
-
+/* Header */
 .header {
-  background: #0B0B0B;
-  border-color: #383838;
+  background: #000000 !important;
+  border-bottom: 1px solid #262626 !important;
 }
 
-.logo,
-.navigation a {
-  color: #E5E5E5;
+/* Cards */
+.service-card {
+  background: #080808 !important;
+  color: #FFFFFF !important;
+  border: 1px solid #262626 !important;
 }
 
-.navigation a:hover {
-  color: #929292;
-}
-
-/* Hero */
-
-.hero,
-.why,
-.contact {
-  background: #0B0B0B;
+.service-card:hover {
+  background: #111111 !important;
+  border-color: #777777 !important;
 }
 
 /* Headings */
-
-.intro h2,
-.section-heading h2,
-.process h2,
-.faq h2,
-.modal-content h2,
-.modal-content h3 {
-  color: #E5E5E5;
+h1, h2, h3, h4,
+.logo,
+.navigation a,
+.faq summary {
+  color: #FFFFFF !important;
 }
 
-.intro h2 span,
-.section-heading h2 span,
-.why h2 span,
-.process h2 span,
-.faq h2 span,
-.contact h2 span {
-  color: #929292;
-}
-
-/* Text */
-
-.intro-text p,
-.section-heading > p,
+/* Paragraphs */
+p,
+.intro-text,
 .service-card p,
 .process-item p,
 .faq details p,
 .modal-content p,
 .modal-content li {
-  color: #B5B5B5;
+  color: #AAAAAA !important;
 }
 
-/* Service cards */
-
-.service-card {
-  background: #242424;
-  border-color: #383838;
-}
-
-.service-card:hover {
-  background: #383838;
-  border-color: #929292;
+/* Accent text */
+.intro h2 span,
+.section-heading h2 span,
+.why h2 span,
+.process h2 span,
+.faq h2 span,
+.contact h2 span,
+.eyebrow,
+.service-index {
+  color: #999999 !important;
 }
 
 /* Portfolio */
-
-.portfolio {
-  background: #191919;
-}
-
 .work-dark {
-  background: #080808;
-  color: #E5E5E5;
+  background: #000000 !important;
+  color: #FFFFFF !important;
 }
 
 .work-yellow {
-  background: #929292;
-  color: #080808;
+  background: #777777 !important;
+  color: #000000 !important;
 }
 
 .work-cream {
-  background: #333333;
-  color: #E5E5E5;
-}
-
-/* Process */
-
-.process-list,
-.process-item {
-  border-color: #444444;
-}
-
-.process-item h3 {
-  color: #E5E5E5;
-}
-
-/* FAQ */
-
-.faq details {
-  border-color: #383838;
-}
-
-.faq summary {
-  color: #E5E5E5;
+  background: #111111 !important;
+  color: #FFFFFF !important;
 }
 
 /* Buttons */
-
 .button-yellow {
-  background: #929292;
-  color: #080808;
+  background: #FFFFFF !important;
+  color: #000000 !important;
+  border: 1px solid #FFFFFF !important;
 }
 
 .button-yellow:hover {
-  background: #C0C0C0;
+  background: #CCCCCC !important;
 }
 
 .button-outline {
-  border-color: #929292;
-  color: #E5E5E5;
+  background: transparent !important;
+  color: #FFFFFF !important;
+  border: 1px solid #777777 !important;
 }
 
-/* Contact form */
+.button-outline:hover {
+  background: #FFFFFF !important;
+  color: #000000 !important;
+}
 
+/* Form fields */
 .contact-form input,
 .contact-form textarea,
 .contact-form select {
-  background: #191919;
-  color: #E5E5E5;
-  border-color: #555555;
+  background: #080808 !important;
+  color: #FFFFFF !important;
+  border: 1px solid #333333 !important;
 }
 
 .contact-form input::placeholder,
 .contact-form textarea::placeholder {
-  color: #929292;
+  color: #777777 !important;
+}
+
+/* Borders */
+.process-list,
+.process-item,
+.faq details {
+  border-color: #292929 !important;
 }
 
 /* Footer */
-
 .footer {
-  background: #050505;
+  background: #000000 !important;
+  border-top: 1px solid #222222 !important;
 }
 
 .footer-logo,
 .footer-heading {
-  color: #929292 !important;
+  color: #FFFFFF !important;
 }
 
-/* Details */
-
-.eyebrow,
-.service-index,
-.process-item > span,
-.text-link,
-.modal-close {
-  color: #929292;
-}
-
-.text-link {
-  border-color: #929292;
-}
-
+/* Popup */
 .modal-content {
-  background: #191919;
+  background: #080808 !important;
+  color: #FFFFFF !important;
 }
 
-.modal-close {
-  color: #E5E5E5;
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #444444;
 }
