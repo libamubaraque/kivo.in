@@ -1,21 +1,23 @@
 
-/* ==================================================
-   KIVO. — BLACK & WHITE EDITORIAL DESIGN
-   Complete responsive stylesheet
-================================================== */
+/* ==========================================
+   KIVO. — LUXURY GREY EDITION
+   Elegant • Minimal • Editorial
+========================================== */
 
 :root {
-  --black: #000000;
-  --deep-black: #080808;
-  --charcoal: #151515;
-  --dark-grey: #292929;
-  --mid-grey: #777777;
-  --soft-grey: #AAAAAA;
-  --light-grey: #E5E5E5;
+  --burgundy: #D5D5D5;
+  --olive: #777777;
+  --ivory: #E5E5E5;
+  --wine: #111111;
+  --muted: #666666;
   --white: #FFFFFF;
-  --border: #303030;
-  --font-main: 'DM Sans', Arial, sans-serif;
-  --font-display: Georgia, 'Times New Roman', serif;
+  --border: #C5C5C5;
+
+  --black: #111111;
+  --grey: #D5D5D5;
+  --dark-grey: #222222;
+  --light-grey: #EEEEEE;
+  --silver: #999999;
 }
 
 * {
@@ -30,19 +32,11 @@ html {
 }
 
 body {
-  font-family: var(--font-main);
-  background: var(--black);
-  color: var(--white);
+  font-family: 'DM Sans', Arial, sans-serif;
+  background: #D5D5D5;
+  color: #111111;
   line-height: 1.7;
   overflow-x: hidden;
-}
-
-body,
-button,
-input,
-textarea,
-select {
-  font-family: var(--font-main);
 }
 
 a {
@@ -50,78 +44,64 @@ a {
   text-decoration: none;
 }
 
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
 button {
   cursor: pointer;
 }
 
 img {
-  display: block;
   max-width: 100%;
+  display: block;
 }
 
-.section {
-  padding: 110px 9%;
-}
-
-.eyebrow {
-  color: var(--mid-grey);
-  font-size: 10px;
-  font-weight: 700;
-  letter-spacing: 2.5px;
-  margin-bottom: 22px;
-}
-
-h1, h2, h3 {
+h1, h2, h3, h4 {
   font-weight: 500;
 }
 
 ::selection {
-  background: #FFFFFF;
-  color: #000000;
+  background: #111111;
+  color: #FFFFFF;
 }
 
-
-/* ==================================================
-   ANNOUNCEMENT BAR
-================================================== */
+/* ==========================================
+   ANNOUNCEMENT
+========================================== */
 
 .announcement {
   min-height: 34px;
   padding: 7px 8%;
-  background: #000000;
-  border-bottom: 1px solid #242424;
+  background: #111111;
+  color: #D5D5D5;
   display: flex;
-  align-items: center;
   justify-content: space-between;
+  align-items: center;
   gap: 15px;
-  color: #AAAAAA;
   font-size: 9px;
   letter-spacing: 1.5px;
 }
 
 .announcement div {
   display: flex;
-  align-items: center;
   gap: 12px;
 }
 
 .announcement a {
   color: #FFFFFF;
-  transition: 0.3s;
-}
-
-.announcement a:hover {
-  color: #999999;
 }
 
 .announcement-divider {
-  color: #555555;
+  color: #777777;
 }
 
-
-/* ==================================================
-   HEADER AND NAVIGATION
-================================================== */
+/* ==========================================
+   HEADER
+========================================== */
 
 .header {
   height: 88px;
@@ -129,8 +109,8 @@ h1, h2, h3 {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
-  background: #000000;
-  border-bottom: 1px solid #252525;
+  background: #D5D5D5;
+  border-bottom: 1px solid #B8B8B8;
   position: sticky;
   top: 0;
   z-index: 100;
@@ -149,7 +129,7 @@ h1, h2, h3 {
 
 .nav-left a,
 .nav-right a {
-  color: #CCCCCC;
+  color: #222222;
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 1.3px;
@@ -158,37 +138,35 @@ h1, h2, h3 {
 
 .nav-left a:hover,
 .nav-right a:hover {
-  color: #FFFFFF;
+  color: #777777;
 }
 
 .logo {
-  color: #FFFFFF;
+  color: #111111;
   font-size: 35px;
   font-weight: 800;
   letter-spacing: -3px;
-  line-height: 1;
 }
 
-.logo span,
-.footer-logo span {
+.logo span {
   color: #777777;
 }
 
 .nav-contact {
-  border: 1px solid #777777;
+  border: 1px solid #111111;
   padding: 12px 17px;
 }
 
 .nav-contact:hover {
-  background: #FFFFFF;
-  color: #000000 !important;
+  background: #111111;
+  color: #FFFFFF !important;
 }
 
 .menu-toggle {
   display: none;
   background: transparent;
   border: 0;
-  color: #FFFFFF;
+  color: #111111;
   font-size: 27px;
 }
 
@@ -196,15 +174,14 @@ h1, h2, h3 {
   display: none;
 }
 
-
-/* ==================================================
+/* ==========================================
    BUTTONS
-================================================== */
+========================================== */
 
 .button {
   display: inline-flex;
-  justify-content: center;
   align-items: center;
+  justify-content: center;
   padding: 15px 23px;
   border: 1px solid transparent;
   font-size: 10px;
@@ -215,54 +192,52 @@ h1, h2, h3 {
 
 .button-light {
   background: #FFFFFF;
-  color: #000000;
+  color: #111111;
 }
 
 .button-light:hover {
-  background: #BDBDBD;
+  background: #BBBBBB;
   transform: translateY(-3px);
 }
 
 .button-dark {
-  background: #000000;
+  background: #111111;
   color: #FFFFFF;
 }
 
 .button-dark:hover {
-  background: #333333;
+  background: #444444;
 }
 
 .text-button {
   display: inline-flex;
-  align-items: center;
   gap: 12px;
-  color: #FFFFFF;
+  align-items: center;
+  color: #111111;
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 1.2px;
   border-bottom: 1px solid #777777;
   padding-bottom: 7px;
-  transition: 0.3s;
 }
 
 .text-button:hover {
-  color: #999999;
+  color: #777777;
 }
 
 .dark-text-button {
-  color: #000000;
-  border-color: #777777;
+  color: #FFFFFF;
+  border-color: #AAAAAA;
 }
 
-
-/* ==================================================
-   HERO SECTION
-================================================== */
+/* ==========================================
+   HERO
+========================================== */
 
 .hero {
   min-height: 730px;
   padding: 65px 8% 35px;
-  background: #080808;
+  background: #D5D5D5;
   position: relative;
   overflow: hidden;
   display: flex;
@@ -279,14 +254,14 @@ h1, h2, h3 {
 
 .hero-topline p {
   font-size: 10px;
-  line-height: 1.5;
   font-weight: 700;
   letter-spacing: 2px;
+  color: #222222;
 }
 
 .hero-side-note {
   text-align: right;
-  color: #999999;
+  color: #555555 !important;
 }
 
 .hero-wordmark {
@@ -299,14 +274,14 @@ h1, h2, h3 {
   line-height: 1;
   font-weight: 800;
   letter-spacing: -0.09em;
-  color: #181818;
+  color: #BEBEBE;
   white-space: nowrap;
   z-index: 0;
   pointer-events: none;
 }
 
 .hero-wordmark span {
-  color: #444444;
+  color: #999999;
 }
 
 .hero-photo {
@@ -316,11 +291,11 @@ h1, h2, h3 {
   width: 39%;
   height: 490px;
   background:
-    linear-gradient(0deg, rgba(0,0,0,0.5), transparent 60%),
+    linear-gradient(0deg, rgba(0,0,0,0.4), transparent 60%),
     url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85")
     center/cover no-repeat;
   filter: grayscale(100%);
-  opacity: 0.65;
+  opacity: 0.85;
 }
 
 .hero-copy {
@@ -331,25 +306,25 @@ h1, h2, h3 {
 }
 
 .hero-copy .eyebrow {
-  color: #BBBBBB;
+  color: #444444;
 }
 
 .hero h1 {
-  font-family: var(--font-display);
+  font-family: Georgia, 'Times New Roman', serif;
   font-size: clamp(48px, 7vw, 88px);
   line-height: 1.08;
   letter-spacing: -2px;
-  color: #FFFFFF;
+  color: #111111;
 }
 
 .hero h1 span {
-  color: #A0A0A0;
+  color: #666666;
   font-style: italic;
 }
 
 .hero-description {
   max-width: 450px;
-  color: #B7B7B7;
+  color: #444444;
   font-size: 14px;
   margin: 25px 0 30px;
 }
@@ -367,22 +342,21 @@ h1, h2, h3 {
   display: flex;
   justify-content: space-between;
   gap: 15px;
-  border-top: 1px solid #444444;
+  border-top: 1px solid #AAAAAA;
   padding-top: 18px;
-  color: #999999;
+  color: #555555;
   font-size: 9px;
   letter-spacing: 1.7px;
 }
 
-
-/* ==================================================
+/* ==========================================
    CATEGORY CARDS
-================================================== */
+========================================== */
 
 .category-band {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  background: #000000;
+  background: #D5D5D5;
   padding: 0 8% 90px;
   gap: 14px;
 }
@@ -391,7 +365,7 @@ h1, h2, h3 {
   min-height: 270px;
   position: relative;
   overflow: hidden;
-  background: #171717;
+  background: #222222;
   display: flex;
   align-items: flex-end;
   padding: 25px;
@@ -403,7 +377,7 @@ h1, h2, h3 {
   inset: 0;
   background: linear-gradient(
     0deg,
-    rgba(0,0,0,0.85),
+    rgba(0,0,0,0.8),
     rgba(0,0,0,0.05)
   );
   z-index: 1;
@@ -416,7 +390,7 @@ h1, h2, h3 {
   height: 100%;
   object-fit: cover;
   filter: grayscale(100%);
-  transition: transform 0.6s ease;
+  transition: transform 0.6s;
 }
 
 .category-card:hover img {
@@ -440,7 +414,7 @@ h1, h2, h3 {
 }
 
 .category-title {
-  font-family: var(--font-display);
+  font-family: Georgia, serif;
   font-size: 27px;
   line-height: 1.15;
 }
@@ -450,14 +424,13 @@ h1, h2, h3 {
   font-size: 24px;
 }
 
-
-/* ==================================================
-   EDITORIAL / ABOUT SECTION
-================================================== */
+/* ==========================================
+   EDITORIAL / ABOUT
+========================================== */
 
 .editorial {
-  background: #F1F1F1;
-  color: #000000;
+  background: #EEEEEE;
+  color: #111111;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 9%;
@@ -481,7 +454,7 @@ h1, h2, h3 {
 }
 
 .editorial-copy h2 {
-  font-family: var(--font-display);
+  font-family: Georgia, serif;
   font-size: clamp(40px, 5vw, 65px);
   line-height: 1.15;
   margin-bottom: 25px;
@@ -502,14 +475,25 @@ h1, h2, h3 {
   margin-top: 18px;
 }
 
-
-/* ==================================================
+/* ==========================================
    SERVICES
-================================================== */
+========================================== */
 
 .services {
-  background: #080808;
+  background: #111111;
   color: #FFFFFF;
+}
+
+.section {
+  padding: 110px 9%;
+}
+
+.eyebrow {
+  color: #888888;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  margin-bottom: 22px;
 }
 
 .section-top {
@@ -522,20 +506,20 @@ h1, h2, h3 {
 
 .section-top h2,
 .portfolio-heading h2 {
-  font-family: var(--font-display);
+  font-family: Georgia, serif;
   font-size: clamp(42px, 5vw, 65px);
   line-height: 1.1;
 }
 
 .section-top h2 span,
 .portfolio-heading h2 span {
-  color: #888888;
+  color: #AAAAAA;
   font-style: italic;
 }
 
 .section-top > p {
   max-width: 330px;
-  color: #AAAAAA;
+  color: #BBBBBB;
   font-size: 13px;
 }
 
@@ -543,36 +527,36 @@ h1, h2, h3 {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 1px;
-  background: #363636;
-  border: 1px solid #363636;
+  background: #555555;
+  border: 1px solid #555555;
 }
 
 .service-card {
   min-height: 230px;
-  background: #080808;
+  background: #181818;
   padding: 30px;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   cursor: pointer;
-  transition: background 0.3s ease;
+  transition: background 0.3s;
   outline: none;
 }
 
 .service-card:hover,
 .service-card:focus-visible {
-  background: #1C1C1C;
+  background: #303030;
 }
 
 .service-index {
-  color: #999999;
+  color: #AAAAAA;
   font-size: 10px;
   font-weight: 700;
   letter-spacing: 2px;
 }
 
 .service-card h3 {
-  font-family: var(--font-display);
+  font-family: Georgia, serif;
   font-size: 29px;
   line-height: 1.2;
   margin: 20px 0 10px;
@@ -581,7 +565,7 @@ h1, h2, h3 {
 
 .service-card p {
   max-width: 420px;
-  color: #AAAAAA;
+  color: #BBBBBB;
   font-size: 12px;
 }
 
@@ -598,26 +582,21 @@ h1, h2, h3 {
 
 .section-footnote {
   margin-top: 25px;
-  color: #888888;
+  color: #AAAAAA;
   font-size: 9px;
   letter-spacing: 1.7px;
 }
 
-.section-footnote span {
-  color: #FFFFFF;
-}
-
-
-/* ==================================================
+/* ==========================================
    FEATURE BANNER
-================================================== */
+========================================== */
 
 .feature-banner {
   min-height: 500px;
   display: grid;
   grid-template-columns: 1fr 1fr;
-  background: #EDEDED;
-  color: #000000;
+  background: #E5E5E5;
+  color: #111111;
 }
 
 .feature-image {
@@ -641,7 +620,7 @@ h1, h2, h3 {
 }
 
 .feature-copy h2 {
-  font-family: var(--font-display);
+  font-family: Georgia, serif;
   font-size: clamp(45px, 5vw, 65px);
   line-height: 1.1;
   margin-bottom: 20px;
@@ -658,13 +637,12 @@ h1, h2, h3 {
   margin-bottom: 28px;
 }
 
-
-/* ==================================================
-   BENEFITS STRIP
-================================================== */
+/* ==========================================
+   BENEFITS
+========================================== */
 
 .benefits {
-  background: #000000;
+  background: #222222;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   padding: 55px 8%;
@@ -675,7 +653,7 @@ h1, h2, h3 {
   display: flex;
   align-items: flex-start;
   gap: 15px;
-  border-right: 1px solid #333333;
+  border-right: 1px solid #555555;
   padding-right: 15px;
 }
 
@@ -684,7 +662,7 @@ h1, h2, h3 {
 }
 
 .benefit-icon {
-  color: #AAAAAA;
+  color: #CCCCCC;
   font-size: 25px;
 }
 
@@ -696,18 +674,17 @@ h1, h2, h3 {
 }
 
 .benefits p {
-  color: #888888;
+  color: #BBBBBB;
   font-size: 11px;
 }
 
-
-/* ==================================================
+/* ==========================================
    PORTFOLIO
-================================================== */
+========================================== */
 
 .portfolio {
-  background: #F1F1F1;
-  color: #000000;
+  background: #EEEEEE;
+  color: #111111;
 }
 
 .portfolio-heading {
@@ -774,7 +751,7 @@ h1, h2, h3 {
 }
 
 .portfolio-card h3 {
-  font-family: var(--font-display);
+  font-family: Georgia, serif;
   font-size: 29px;
   line-height: 1.2;
   margin: 15px 0 10px;
@@ -785,33 +762,27 @@ h1, h2, h3 {
   font-size: 12px;
 }
 
-.portfolio .section-footnote {
-  color: #777777;
-  margin-top: 45px;
-}
-
-
-/* ==================================================
+/* ==========================================
    PROCESS
-================================================== */
+========================================== */
 
 .process {
-  background: #080808;
-  color: #FFFFFF;
+  background: #D5D5D5;
+  color: #111111;
 }
 
 .process h2 {
-  font-family: var(--font-display);
+  font-family: Georgia, serif;
   font-size: clamp(42px, 5vw, 65px);
 }
 
 .process h2 span {
-  color: #888888;
+  color: #777777;
   font-style: italic;
 }
 
 .process-list {
-  border-top: 1px solid #383838;
+  border-top: 1px solid #AAAAAA;
 }
 
 .process-list article {
@@ -819,38 +790,37 @@ h1, h2, h3 {
   grid-template-columns: 100px 1fr;
   gap: 25px;
   padding: 30px 0;
-  border-bottom: 1px solid #383838;
+  border-bottom: 1px solid #AAAAAA;
 }
 
 .process-list article > span {
-  color: #888888;
+  color: #777777;
   font-size: 13px;
   font-weight: 700;
 }
 
 .process-list h3 {
-  font-family: var(--font-display);
+  font-family: Georgia, serif;
   font-size: 27px;
 }
 
 .process-list p {
-  color: #AAAAAA;
+  color: #555555;
   font-size: 13px;
   margin-top: 7px;
 }
 
-
-/* ==================================================
+/* ==========================================
    FAQ
-================================================== */
+========================================== */
 
 .faq {
-  background: #F1F1F1;
-  color: #000000;
+  background: #EEEEEE;
+  color: #111111;
 }
 
 .faq h2 {
-  font-family: var(--font-display);
+  font-family: Georgia, serif;
   font-size: clamp(40px, 5vw, 62px);
   margin-bottom: 45px;
 }
@@ -865,7 +835,7 @@ h1, h2, h3 {
 }
 
 .faq details {
-  border-bottom: 1px solid #CCCCCC;
+  border-bottom: 1px solid #C5C5C5;
   padding: 23px 0;
 }
 
@@ -898,13 +868,12 @@ h1, h2, h3 {
   font-size: 13px;
 }
 
-
-/* ==================================================
+/* ==========================================
    CONTACT
-================================================== */
+========================================== */
 
 .contact {
-  background: #000000;
+  background: #111111;
   color: #FFFFFF;
   display: grid;
   grid-template-columns: 0.9fr 1.1fr;
@@ -913,20 +882,20 @@ h1, h2, h3 {
 }
 
 .contact-heading h2 {
-  font-family: var(--font-display);
+  font-family: Georgia, serif;
   font-size: clamp(48px, 6vw, 75px);
   line-height: 1.1;
   margin-bottom: 25px;
 }
 
 .contact-heading h2 span {
-  color: #999999;
+  color: #AAAAAA;
   font-style: italic;
 }
 
 .contact-heading > p:last-child {
   max-width: 370px;
-  color: #AAAAAA;
+  color: #BBBBBB;
   font-size: 14px;
 }
 
@@ -948,7 +917,7 @@ h1, h2, h3 {
 
 .contact-form label {
   display: block;
-  color: #BBBBBB;
+  color: #CCCCCC;
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 1.4px;
@@ -962,8 +931,8 @@ h1, h2, h3 {
   width: 100%;
   padding: 15px;
   color: #FFFFFF;
-  background: #111111;
-  border: 1px solid #383838;
+  background: #222222;
+  border: 1px solid #555555;
   border-radius: 0;
   outline: none;
   font-size: 12px;
@@ -972,16 +941,16 @@ h1, h2, h3 {
 .contact-form input:focus,
 .contact-form textarea:focus,
 .contact-form select:focus {
-  border-color: #AAAAAA;
+  border-color: #FFFFFF;
 }
 
 .contact-form input::placeholder,
 .contact-form textarea::placeholder {
-  color: #777777;
+  color: #AAAAAA;
 }
 
 .contact-form select option {
-  background: #111111;
+  background: #222222;
   color: #FFFFFF;
 }
 
@@ -996,21 +965,20 @@ h1, h2, h3 {
 }
 
 .form-note {
-  color: #999999;
+  color: #AAAAAA;
   font-size: 10px;
   margin-top: 7px;
 }
 
-
-/* ==================================================
+/* ==========================================
    FOOTER
-================================================== */
+========================================== */
 
 .footer {
   background: #080808;
   color: #FFFFFF;
   padding: 70px 9% 25px;
-  border-top: 1px solid #262626;
+  border-top: 1px solid #444444;
 }
 
 .footer-main {
@@ -1026,14 +994,18 @@ h1, h2, h3 {
   letter-spacing: -4px;
 }
 
+.footer-logo span {
+  color: #AAAAAA;
+}
+
 .footer-brand p {
-  color: #999999;
+  color: #AAAAAA;
   font-size: 13px;
   margin-top: 15px;
 }
 
 .footer-main h3 {
-  color: #888888;
+  color: #AAAAAA;
   font-size: 9px;
   letter-spacing: 2px;
   margin-bottom: 20px;
@@ -1041,24 +1013,23 @@ h1, h2, h3 {
 
 .footer-main > div:not(:first-child) a {
   display: block;
-  color: #BBBBBB;
+  color: #CCCCCC;
   font-size: 12px;
   margin: 11px 0;
   transition: 0.3s;
 }
 
-.footer-main a:hover,
-.footer-bottom a:hover {
+.footer-main a:hover {
   color: #FFFFFF;
 }
 
 .footer-bottom {
-  border-top: 1px solid #303030;
+  border-top: 1px solid #383838;
   padding-top: 20px;
   display: flex;
   justify-content: space-between;
   gap: 15px;
-  color: #888888;
+  color: #AAAAAA;
   font-size: 9px;
   letter-spacing: 1px;
 }
@@ -1068,10 +1039,9 @@ h1, h2, h3 {
   font-weight: 700;
 }
 
-
-/* ==================================================
+/* ==========================================
    SERVICE POPUP
-================================================== */
+========================================== */
 
 .modal {
   display: none;
@@ -1097,9 +1067,9 @@ h1, h2, h3 {
   position: relative;
   margin: auto;
   padding: 55px;
-  background: #111111;
-  color: #FFFFFF;
-  border: 1px solid #444444;
+  background: #EEEEEE;
+  color: #111111;
+  border: 1px solid #AAAAAA;
 }
 
 .modal-close {
@@ -1108,18 +1078,19 @@ h1, h2, h3 {
   right: 20px;
   background: transparent;
   border: 0;
-  color: #FFFFFF;
+  color: #111111;
   font-size: 35px;
 }
 
 .modal-content h2 {
-  font-family: var(--font-display);
+  font-family: Georgia, serif;
   font-size: 42px;
   margin-bottom: 18px;
+  color: #111111;
 }
 
 .modal-content h3 {
-  color: #FFFFFF;
+  color: #111111;
   font-size: 12px;
   letter-spacing: 1.2px;
   margin: 28px 0 10px;
@@ -1127,7 +1098,7 @@ h1, h2, h3 {
 
 .modal-content p,
 .modal-content li {
-  color: #AAAAAA;
+  color: #555555;
   font-size: 13px;
 }
 
@@ -1143,10 +1114,35 @@ h1, h2, h3 {
   margin-top: 30px;
 }
 
+/* ==========================================
+   GENERAL LINKS AND SCROLLBAR
+========================================== */
 
-/* ==================================================
-   RESPONSIVE DESIGN — TABLETS
-================================================== */
+a,
+button {
+  transition: 0.25s ease;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111111;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888888;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #BBBBBB;
+}
+
+/* ==========================================
+   TABLET
+========================================== */
 
 @media (max-width: 1000px) {
   .header {
@@ -1181,10 +1177,9 @@ h1, h2, h3 {
   }
 }
 
-
-/* ==================================================
-   RESPONSIVE DESIGN — MOBILE
-================================================== */
+/* ==========================================
+   MOBILE
+========================================== */
 
 @media (max-width: 700px) {
   .announcement {
@@ -1223,8 +1218,8 @@ h1, h2, h3 {
     width: 100%;
     z-index: 99;
     padding: 25px 7%;
-    background: #080808;
-    border-bottom: 1px solid #333333;
+    background: #EEEEEE;
+    border-bottom: 1px solid #BBBBBB;
     flex-direction: column;
     gap: 20px;
   }
@@ -1234,7 +1229,7 @@ h1, h2, h3 {
   }
 
   .mobile-navigation a {
-    color: #FFFFFF;
+    color: #111111;
     font-size: 11px;
     font-weight: 700;
     letter-spacing: 1.5px;
@@ -1255,7 +1250,7 @@ h1, h2, h3 {
     height: 340px;
     top: 130px;
     right: 6%;
-    opacity: 0.4;
+    opacity: 0.55;
   }
 
   .hero-copy {
@@ -1384,10 +1379,9 @@ h1, h2, h3 {
   }
 }
 
-
-/* ==================================================
+/* ==========================================
    SMALL PHONES
-================================================== */
+========================================== */
 
 @media (max-width: 380px) {
   .hero-actions {
