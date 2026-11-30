@@ -1,16 +1,15 @@
-
 /* ==================================
    KIVO - MAIN DESIGN
 ================================== */
 
 :root {
   --burgundy: #54152D;
-  --lemon: #F2EA69;
+  --olive: #87905A;
   --ivory: #FFF9EF;
   --wine: #32101F;
-  --muted: #806C72;
+  --muted: #777766;
   --white: #FFFFFF;
-  --border: #E9DCE0;
+  --border: #DADCCB;
 }
 
 * {
@@ -86,7 +85,7 @@ a {
 }
 
 .logo span {
-  color: #C7B900;
+  color: #68713D;
 }
 
 .navigation {
@@ -102,7 +101,7 @@ a {
 }
 
 .navigation a:hover {
-  color: #A12D55;
+  color: #68713D;
 }
 
 .navigation .nav-contact {
@@ -114,7 +113,7 @@ a {
 
 .navigation .nav-contact:hover {
   background: var(--wine);
-  color: var(--lemon);
+  color: var(--olive);
 }
 
 .menu-toggle {
@@ -144,12 +143,12 @@ a {
 }
 
 .button-yellow {
-  background: var(--lemon);
+  background: var(--olive);
   color: var(--wine);
 }
 
 .button-yellow:hover {
-  background: #E7DC42;
+  background: #A0A875;
   transform: translateY(-3px);
 }
 
@@ -187,7 +186,7 @@ a {
 }
 
 .hero .eyebrow {
-  color: var(--lemon);
+  color: var(--olive);
 }
 
 .hero h1 {
@@ -199,11 +198,11 @@ a {
 }
 
 .hero h1 span {
-  color: var(--lemon);
+  color: var(--olive);
 }
 
 .hero-description {
-  color: #E8D9DF;
+  color: #E3E5D7;
   max-width: 540px;
   margin: 28px 0 32px;
   font-size: 15px;
@@ -242,7 +241,7 @@ a {
   margin-top: 110px;
   padding-top: 20px;
   border-top: 1px solid rgba(255,255,255,0.25);
-  color: #E8D9DF;
+  color: #E3E5D7;
   font-size: 9px;
   letter-spacing: 2px;
 }
@@ -282,7 +281,7 @@ a {
 .process h2 span,
 .faq h2 span,
 .contact h2 span {
-  color: #A83E60;
+  color: #78834A;
 }
 
 .intro-text p {
@@ -298,7 +297,7 @@ a {
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 1px;
-  border-bottom: 2px solid var(--lemon);
+  border-bottom: 2px solid var(--olive);
   padding-bottom: 5px;
 }
 
@@ -308,7 +307,7 @@ a {
 ================================== */
 
 .services {
-  background: #F5EDE7;
+  background: #EEF0E4;
 }
 
 .section-heading {
@@ -352,13 +351,13 @@ a {
 
 .service-card:hover p,
 .service-card:hover .service-index {
-  color: #E8D9DF;
+  color: #E3E5D7;
 }
 
 .service-index {
   font-size: 11px;
   font-weight: 800;
-  color: #A83E60;
+  color: #78834A;
   letter-spacing: 2px;
 }
 
@@ -399,7 +398,7 @@ a {
 }
 
 .why .eyebrow {
-  color: var(--lemon);
+  color: var(--olive);
 }
 
 .why h2 {
@@ -408,7 +407,7 @@ a {
 }
 
 .why h2 span {
-  color: var(--lemon);
+  color: var(--olive);
 }
 
 .why-grid {
@@ -423,7 +422,7 @@ a {
 }
 
 .why-grid article span {
-  color: var(--lemon);
+  color: var(--olive);
   font-size: 12px;
 }
 
@@ -435,7 +434,7 @@ a {
 }
 
 .why-grid p {
-  color: #E8D9DF;
+  color: #E3E5D7;
   font-size: 12px;
 }
 
@@ -489,12 +488,12 @@ a {
 }
 
 .work-yellow {
-  background: var(--lemon);
+  background: var(--olive);
   color: var(--wine);
 }
 
 .work-cream {
-  background: #EBD9D5;
+  background: #E5E2D2;
   color: var(--burgundy);
 }
 
@@ -513,7 +512,7 @@ a {
 ================================== */
 
 .process {
-  background: #F5EDE7;
+  background: #EEF0E4;
 }
 
 .process h2 {
@@ -521,7 +520,7 @@ a {
 }
 
 .process-list {
-  border-top: 1px solid #D8C6CB;
+  border-top: 1px solid #D1D5C5;
 }
 
 .process-item {
@@ -529,13 +528,13 @@ a {
   grid-template-columns: 80px 1fr;
   gap: 25px;
   padding: 30px 0;
-  border-bottom: 1px solid #D8C6CB;
+  border-bottom: 1px solid #D1D5C5;
 }
 
 .process-item > span {
   font-size: 13px;
   font-weight: 800;
-  color: #A83E60;
+  color: #78834A;
 }
 
 .process-item h3 {
@@ -598,7 +597,7 @@ a {
 }
 
 .contact .eyebrow {
-  color: var(--lemon);
+  color: var(--olive);
 }
 
 .contact h2 {
@@ -607,7 +606,7 @@ a {
 }
 
 .contact h2 span {
-  color: var(--lemon);
+  color: var(--olive);
 }
 
 .contact-grid {
@@ -617,14 +616,14 @@ a {
 }
 
 .contact-intro > p {
-  color: #E8D9DF;
+  color: #E3E5D7;
   font-size: 14px;
   margin-bottom: 20px;
   max-width: 400px;
 }
 
 .contact-intro .contact-email {
-  color: var(--lemon);
+  color: var(--olive);
   font-size: 11px;
   letter-spacing: 2px;
   font-weight: 800;
@@ -657,7 +656,7 @@ a {
 
 .contact-form input::placeholder,
 .contact-form textarea::placeholder {
-  color: #D6BFC8;
+  color: #D5D9C7;
 }
 
 .contact-form select option {
@@ -668,7 +667,7 @@ a {
 .contact-form input:focus,
 .contact-form textarea:focus,
 .contact-form select:focus {
-  border-color: var(--lemon);
+  border-color: var(--olive);
 }
 
 .contact-form button {
@@ -676,7 +675,7 @@ a {
 }
 
 .form-note {
-  color: #E8D9DF;
+  color: #E3E5D7;
   font-size: 11px;
   margin-top: 12px;
 }
@@ -703,16 +702,16 @@ a {
   font-size: 39px;
   font-weight: 800;
   letter-spacing: -2px;
-  color: var(--lemon);
+  color: var(--olive);
 }
 
 .footer-top p {
   font-size: 12px;
-  color: #D8C4CC;
+  color: #D0D5C3;
 }
 
 .footer-heading {
-  color: var(--lemon) !important;
+  color: var(--olive) !important;
   font-size: 10px !important;
   letter-spacing: 2px;
   font-weight: 800;
@@ -722,13 +721,13 @@ a {
 .footer-top > div:not(:first-child) a {
   display: block;
   font-size: 12px;
-  color: #E8D9DF;
+  color: #E3E5D7;
   margin: 10px 0;
 }
 
 .footer-top a:hover,
 .footer-bottom a:hover {
-  color: var(--lemon);
+  color: var(--olive);
 }
 
 .footer-bottom {
@@ -738,7 +737,7 @@ a {
   justify-content: space-between;
   gap: 15px;
   font-size: 10px;
-  color: #D8C4CC;
+  color: #D0D5C3;
 }
 
 .footer-bottom a {
@@ -996,4 +995,3 @@ a {
   }
 
 }
-
