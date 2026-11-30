@@ -41,14 +41,7 @@ if (contactForm) {
     formMessage.textContent =
       "Opening Gmail with your enquiry...";
 
-    const gmailWindow = window.open(
-      gmailUrl,
-      "_blank"
-    );
-
-    if (!gmailWindow) {
-      window.location.href = gmailUrl;
-    }
+window.location.href = gmailUrl;
   });
 }
 
