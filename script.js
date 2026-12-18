@@ -387,3 +387,21 @@ if (siteHeader) {
   updateHeader();
   window.addEventListener("scroll", updateHeader, { passive: true });
 }
+
+
+// KIVO front-page contact strip: opens a pre-addressed email draft.
+// This is intentionally transparent: it does not silently subscribe/store visitor data.
+const connectForm = document.getElementById("connectForm");
+if (connectForm) {
+  connectForm.addEventListener("submit", event => {
+    event.preventDefault();
+    const emailField = document.getElementById("connectEmail");
+    const note = document.getElementById("connectNote");
+    if (!emailField || !emailField.reportValidity()) return;
+    const subject = encodeURIComponent("Let's connect with KIVO");
+    const body = encodeURIComponent("Hello KIVO,\n\nYou can reach me at: " + emailField.value + "\n\nI'd love to know more about your services.");
+    const mailto = "mailto:kivo.in.official@gmail.com?subject=" + subject + "&body=" + body;
+    if (note) note.textContent = "Your email app is opening with a message to KIVO. Please review and send it there.";
+    window.location.href = mailto;
+  });
+}
