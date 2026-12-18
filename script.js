@@ -16,6 +16,7 @@ if (menuToggle && navigation) {
 
     menuToggle.textContent = isOpen ? "×" : "☰";
     menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
   });
 
   navigation.querySelectorAll("a").forEach(link => {
@@ -23,6 +24,7 @@ if (menuToggle && navigation) {
       navigation.classList.remove("active");
       menuToggle.textContent = "☰";
       menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Open navigation");
     });
   });
 }
@@ -206,6 +208,7 @@ if (serviceGrid) {
 /* ---------------- SERVICE DETAIL POPUP ---------------- */
 
 const modal = document.getElementById("serviceModal");
+let lastFocusedElement = null;
 const modalClose = document.getElementById("modalClose");
 
 function openService(service) {
@@ -236,6 +239,7 @@ function openService(service) {
     includes.appendChild(listItem);
   });
 
+  lastFocusedElement = document.activeElement;
   modal.classList.add("active");
   modal.setAttribute("aria-hidden", "false");
   document.body.style.overflow = "hidden";
@@ -251,6 +255,7 @@ function closeService() {
   modal.classList.remove("active");
   modal.setAttribute("aria-hidden", "true");
   document.body.style.overflow = "";
+  if (lastFocusedElement && typeof lastFocusedElement.focus === "function") lastFocusedElement.focus();
 }
 
 if (modalClose) {
@@ -327,3 +332,58 @@ if (contactForm) {
 
 
 /* ---------------- END OF KIVO JAVASCRIPT ---------------- */
+
+
+/* ---------------- POLISH & ACCESSIBILITY ---------------- */
+
+// Close the mobile menu with Escape and when the visitor taps outside it.
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape" && navigation && navigation.classList.contains("active")) {
+    navigation.classList.remove("active");
+    if (menuToggle) {
+      menuToggle.textContent = "☰";
+      menuToggle.setAttribute("aria-expanded", "false");
+      menuToggle.setAttribute("aria-label", "Open navigation");
+      menuToggle.focus();
+    }
+  }
+});
+
+document.addEventListener("click", event => {
+  if (!navigation || !menuToggle || !navigation.classList.contains("active")) return;
+  if (!navigation.contains(event.target) && !menuToggle.contains(event.target)) {
+    navigation.classList.remove("active");
+    menuToggle.textContent = "☰";
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Open navigation");
+  }
+});
+
+// Add subtle entrance reveals without hiding content if the browser lacks support.
+const revealTargets = document.querySelectorAll(
+  ".about-copy, .statement-band, .section-top, .section-title-row, .service-card, .work-card, .process-heading, .process-list article, .contact-heading, .contact-form"
+);
+if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  document.body.classList.add("reveal-ready");
+  revealTargets.forEach((element, index) => {
+    element.classList.add("reveal");
+    element.style.transitionDelay = (index % 4) * 70 + "ms";
+  });
+  const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("is-visible");
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revealTargets.forEach(element => revealObserver.observe(element));
+}
+
+// Give the sticky header a light shadow after scrolling.
+const siteHeader = document.querySelector(".site-header");
+if (siteHeader) {
+  const updateHeader = () => siteHeader.classList.toggle("scrolled", window.scrollY > 12);
+  updateHeader();
+  window.addEventListener("scroll", updateHeader, { passive: true });
+}
